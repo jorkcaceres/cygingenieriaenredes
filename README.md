@@ -34,3 +34,7 @@ patterns/           Secciones reutilizables
 El repositorio se clona en `wp-content/themes/cg-redes` del hosting (Hostinger → Git). Cada cambio aprobado se sube a `main` y se vuelve a desplegar.
 
 No subir contraseñas ni datos sensibles a este repositorio (es público).
+
+## llms.txt
+
+`docs/llms.txt` es la copia maestra del archivo que se publica en `public_html/llms.txt` (https://cygingenieriaenredes.com/llms.txt). Se mantiene a mano: al agregar páginas nuevas, actualizar este archivo y volver a subirlo a `public_html`. Guardado en UTF-8 con BOM para que las tildes se vean bien.

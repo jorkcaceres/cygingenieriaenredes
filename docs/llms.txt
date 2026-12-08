@@ -1,0 +1,33 @@
+﻿# C&G Ingeniería en Redes S.A.S.
+
+> Empresa de Barranquilla, Atlántico (Colombia), que presta servicios de infraestructura tecnológica, conectividad, mantenimiento y seguridad para empresas, oficinas, comercios y organizaciones.
+
+Lema: "Conectamos tu mundo". Cada proyecto se define de acuerdo con el diagnóstico, las condiciones del sitio y el alcance aprobado por el cliente.
+
+## Servicios
+
+- Cableado estructurado: diseño e instalación de cableado de cobre (UTP) y fibra óptica, racks, patch panels, organización de puntos de red y pruebas de conectividad.
+- Redes inalámbricas: instalación y configuración de redes Wi-Fi empresariales, puntos de acceso, seguridad y pruebas de cobertura.
+- Mantenimiento preventivo de computadores de escritorio y portátiles.
+- CCTV y videovigilancia: cámaras IP y analógicas, grabadores DVR/NVR, acceso remoto, mantenimiento y soluciones de videowall.
+- Control de acceso: lectores, tarjetas, PIN, biometría y cerraduras eléctricas.
+- Consultoría tecnológica: diagnóstico de infraestructura, recomendaciones e informes técnicos.
+
+## Forma de trabajo
+
+1. Escuchamos: entendemos la necesidad, el entorno y las prioridades del cliente.
+2. Evaluamos: revisamos la infraestructura y definimos el alcance técnico.
+3. Proponemos: presentamos alternativas, actividades, materiales, tiempos y cotización.
+4. Ejecutamos: coordinamos la instalación o el mantenimiento aprobado.
+5. Verificamos: realizamos pruebas y entregamos recomendaciones o informe del servicio.
+
+## Contacto
+
+- WhatsApp: +57 313 525 2189 (https://wa.me/573135252189)
+- Correo: dir.operaciones@cygingenieriaenredes.com
+- Ubicación: Barranquilla, Atlántico, Colombia
+
+## Páginas
+
+- [Inicio](https://cygingenieriaenredes.com/): servicios, forma de trabajo y contacto.
+- [Política de tratamiento de datos personales](https://cygingenieriaenredes.com/politica-de-tratamiento-de-datos/)
