@@ -24,9 +24,11 @@ add_action( 'after_setup_theme', 'cg_redes_setup' );
  * Hoja de estilos del sitio.
  */
 function cg_redes_assets() {
-	$ver = wp_get_theme()->get( 'Version' );
-	wp_enqueue_style( 'cg-redes', get_theme_file_uri( 'assets/css/theme.css' ), array(), $ver );
-	wp_enqueue_script( 'cg-redes', get_theme_file_uri( 'assets/js/theme.js' ), array(), $ver, array( 'strategy' => 'defer', 'in_footer' => true ) );
+	// La versión cambia con cada despliegue para evitar CSS/JS en caché.
+	$css = get_theme_file_path( 'assets/css/theme.css' );
+	$js  = get_theme_file_path( 'assets/js/theme.js' );
+	wp_enqueue_style( 'cg-redes', get_theme_file_uri( 'assets/css/theme.css' ), array(), (string) filemtime( $css ) );
+	wp_enqueue_script( 'cg-redes', get_theme_file_uri( 'assets/js/theme.js' ), array(), (string) filemtime( $js ), array( 'strategy' => 'defer', 'in_footer' => true ) );
 }
 add_action( 'wp_enqueue_scripts', 'cg_redes_assets' );
 
