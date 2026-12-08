@@ -47,7 +47,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0.2rem"}},"typography":{"fontWeight":"600"}}} -->
-<p style="margin-top:0.2rem;font-weight:600"><a href="mailto:dir.operaciones@cygingenieriaenredes.com">dir.operaciones@cygingenieriaenredes.com</a></p>
+<p style="margin-top:0.2rem;font-weight:600"><a href="mailto:dir.operaciones@cygingenieriaenredes.com">dir.operaciones@<wbr>cygingenieriaenredes.com</a></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"textColor":"cyan","fontFamily":"mono","fontSize":"xs"} -->
