@@ -98,3 +98,19 @@ function cg_redes_create_policy_page() {
 	update_option( 'cg_redes_policy_page_done', 1 );
 }
 add_action( 'init', 'cg_redes_create_policy_page', 20 );
+
+/**
+ * Favicon del logo C&G. Solo se usa si no se ha configurado un ícono del
+ * sitio desde WordPress (si se configura uno, ese tiene prioridad).
+ */
+function cg_redes_favicon() {
+	if ( has_site_icon() ) {
+		return;
+	}
+	$base = get_theme_file_uri( 'assets/img/brand/' );
+	printf( '<link rel="icon" href="%s" sizes="32x32" />' . "\n", esc_url( $base . 'icon-32.png' ) );
+	printf( '<link rel="icon" href="%s" sizes="192x192" />' . "\n", esc_url( $base . 'icon-192.png' ) );
+	printf( '<link rel="apple-touch-icon" href="%s" />' . "\n", esc_url( $base . 'icon-180.png' ) );
+}
+add_action( 'wp_head', 'cg_redes_favicon', 5 );
+add_action( 'admin_head', 'cg_redes_favicon', 5 );

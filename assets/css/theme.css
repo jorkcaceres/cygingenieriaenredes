@@ -231,7 +231,8 @@ img { height: auto; }
 .cg-footer .cg-footer__label { font-family: var(--cg-mono); font-size: .6875rem; letter-spacing: .14em; text-transform: uppercase; color: var(--cg-cyan); margin-bottom: .75rem; }
 .cg-footer ul { list-style: none; padding-left: 0 !important; margin: 0; }
 .cg-footer li { margin: 0 0 .45rem; }
-.cg-footer .wp-block-site-logo img { width: 64px; }
+.cg-footer__logo { margin: 0 0 1rem; }
+.cg-footer__logo img { display: block; width: 96px; height: 96px; }
 .cg-footer__bottom { border-top: 1px solid rgba(255,255,255,.12); }
 
 /* Botón flotante de WhatsApp ----------------------------------------------- */
