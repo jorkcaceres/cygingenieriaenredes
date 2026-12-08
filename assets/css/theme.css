@@ -68,7 +68,7 @@ img { height: auto; }
 .cg-topbar { font-family: var(--cg-mono); font-size: 0.75rem; letter-spacing: 0.04em; }
 .cg-topbar a { color: inherit; text-decoration: none; }
 .cg-topbar a:hover { color: var(--cg-cyan); }
-@media (max-width: 781px) { .cg-topbar .cg-topbar__loc { display: none; } }
+@media (max-width: 781px) { .cg-topbar .cg-topbar__loc, .cg-topbar .cg-topbar__mail { display: none; } }
 
 /* Encabezado -------------------------------------------------------------- */
 .cg-header {
