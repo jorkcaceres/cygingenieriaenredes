@@ -39,7 +39,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0.2rem"}},"typography":{"fontWeight":"600"}},"fontSize":"lg"} -->
-<p class="has-lg-font-size" style="margin-top:0.2rem;font-weight:600"><a href="https://wa.me/573135252189">313 525 2189</a></p>
+<p class="has-lg-font-size" style="margin-top:0.2rem;font-weight:600"><a href="https://wa.me/573135252189">+57 313 525 2189</a></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"textColor":"cyan","fontFamily":"mono","fontSize":"xs"} -->

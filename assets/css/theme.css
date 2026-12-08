@@ -274,3 +274,8 @@ img { height: auto; }
 /* Etiquetas mono en la tarjeta de contacto */
 .cg-cta .has-mono-font-family { letter-spacing: .14em; margin-bottom: 0; }
 .cg-cta .has-mono-font-family + p { margin-top: .2rem !important; }
+
+/* Sin espacio blanco entre el contenido, el encabezado y el pie */
+.wp-site-blocks > main,
+.wp-site-blocks > footer,
+.wp-site-blocks > .wp-block-template-part { margin-block-start: 0 !important; }

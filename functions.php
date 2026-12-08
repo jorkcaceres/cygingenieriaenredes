@@ -50,3 +50,51 @@ function cg_redes_block_styles() {
 	register_block_style( 'core/group', array( 'name' => 'grid-bg', 'label' => 'Fondo con retícula' ) );
 }
 add_action( 'init', 'cg_redes_block_styles' );
+
+/**
+ * Crea (una sola vez) la página "Política de tratamiento de datos" en español,
+ * como borrador, con el texto base del patrón. Si ya existe una página con ese
+ * enlace, no hace nada. También la marca como página de privacidad del sitio.
+ */
+function cg_redes_create_policy_page() {
+	if ( get_option( 'cg_redes_policy_page_done' ) ) {
+		return;
+	}
+
+	$slug     = 'politica-de-tratamiento-de-datos';
+	$existing = get_posts(
+		array(
+			'name'        => $slug,
+			'post_type'   => 'page',
+			'post_status' => array( 'publish', 'draft', 'pending', 'private', 'future' ),
+			'numberposts' => 1,
+			'fields'      => 'ids',
+		)
+	);
+
+	if ( $existing ) {
+		$page_id = (int) $existing[0];
+	} else {
+		ob_start();
+		include get_theme_file_path( 'patterns/privacy-policy.php' );
+		$content = trim( ob_get_clean() );
+
+		$page_id = wp_insert_post(
+			array(
+				'post_type'    => 'page',
+				'post_status'  => 'draft',
+				'post_title'   => 'Política de tratamiento de datos personales',
+				'post_name'    => $slug,
+				'post_content' => $content,
+			),
+			true
+		);
+		if ( is_wp_error( $page_id ) ) {
+			return;
+		}
+	}
+
+	update_option( 'wp_page_for_privacy_policy', $page_id );
+	update_option( 'cg_redes_policy_page_done', 1 );
+}
+add_action( 'init', 'cg_redes_create_policy_page', 20 );
