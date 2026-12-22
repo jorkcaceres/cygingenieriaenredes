@@ -76,7 +76,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"style":{"color":{"text":"#ffffffbf"}},"fontSize":"sm"} -->
-<p class="has-text-color has-sm-font-size" style="color:#ffffffbf">Mantenimiento preventivo de computadores, cámaras y sistemas de acceso.</p>
+<p class="has-text-color has-sm-font-size" style="color:#ffffffbf">Mantenimiento preventivo de computadores, UPS, cámaras y sistemas de acceso.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 

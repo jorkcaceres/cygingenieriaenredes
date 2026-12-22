@@ -171,6 +171,30 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"cg-service-row","style":{"spacing":{"padding":{"top":"var:preset|spacing|30","bottom":"var:preset|spacing|30","left":"var:preset|spacing|20","right":"var:preset|spacing|20"}}},"layout":{"type":"default"}} -->
+<div class="wp-block-group cg-service-row" style="padding-top:var(--wp--preset--spacing--30);padding-right:var(--wp--preset--spacing--20);padding-bottom:var(--wp--preset--spacing--30);padding-left:var(--wp--preset--spacing--20)"><!-- wp:columns {"isStackedOnMobile":false,"style":{"spacing":{"blockGap":{"left":"var:preset|spacing|30"}}}} -->
+<div class="wp-block-columns is-not-stacked-on-mobile"><!-- wp:column {"width":"3.5rem"} -->
+<div class="wp-block-column" style="flex-basis:3.5rem"><!-- wp:paragraph {"className":"cg-service-n"} -->
+<p class="cg-service-n">07</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column -->
+
+<!-- wp:column {"style":{"spacing":{"blockGap":"0.6rem"}}} -->
+<div class="wp-block-column"><!-- wp:heading {"level":3,"fontSize":"xl"} -->
+<h3 class="wp-block-heading has-xl-font-size">Mantenimiento preventivo de UPS</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"textColor":"muted"} -->
+<p class="has-muted-color has-text-color">Diagnóstico del estado de tus UPS y, cuando se requiere, suministro y reemplazo del banco de baterías.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"cg-service-tags"} -->
+<p class="cg-service-tags">Diagnóstico · Suministro de baterías · Reemplazo del banco de baterías</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></div>

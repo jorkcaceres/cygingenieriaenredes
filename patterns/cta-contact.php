@@ -27,7 +27,7 @@
 <!-- /wp:button -->
 
 <!-- wp:button {"className":"is-style-outline-light"} -->
-<div class="wp-block-button is-style-outline-light"><a class="wp-block-button__link wp-element-button" href="mailto:dir.operaciones@cygingenieriaenredes.com">Enviar un correo</a></div>
+<div class="wp-block-button is-style-outline-light"><a class="wp-block-button__link wp-element-button" href="mailto:contacto@cygingenieriaenredes.com">Enviar un correo</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:column -->
@@ -47,7 +47,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0.2rem"}},"typography":{"fontWeight":"600"}}} -->
-<p style="margin-top:0.2rem;font-weight:600"><a href="mailto:dir.operaciones@cygingenieriaenredes.com">dir.operaciones@<wbr>cygingenieriaenredes.com</a></p>
+<p style="margin-top:0.2rem;font-weight:600"><a href="mailto:contacto@cygingenieriaenredes.com">contacto@<wbr>cygingenieriaenredes.com</a></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"textColor":"cyan","fontFamily":"mono","fontSize":"xs"} -->

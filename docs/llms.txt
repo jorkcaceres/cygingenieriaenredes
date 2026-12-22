@@ -9,6 +9,7 @@ Lema: "Conectamos tu mundo". Cada proyecto se define de acuerdo con el diagnóst
 - Cableado estructurado: diseño e instalación de cableado de cobre (UTP) y fibra óptica, racks, patch panels, organización de puntos de red y pruebas de conectividad.
 - Redes inalámbricas: instalación y configuración de redes Wi-Fi empresariales, puntos de acceso, seguridad y pruebas de cobertura.
 - Mantenimiento preventivo de computadores de escritorio y portátiles.
+- Mantenimiento preventivo de UPS: diagnóstico y, cuando se requiere, suministro y reemplazo del banco de baterías.
 - CCTV y videovigilancia: cámaras IP y analógicas, grabadores DVR/NVR, acceso remoto, mantenimiento y soluciones de videowall.
 - Control de acceso: lectores, tarjetas, PIN, biometría y cerraduras eléctricas.
 - Consultoría tecnológica: diagnóstico de infraestructura, recomendaciones e informes técnicos.
@@ -24,7 +25,7 @@ Lema: "Conectamos tu mundo". Cada proyecto se define de acuerdo con el diagnóst
 ## Contacto
 
 - WhatsApp: +57 313 525 2189 (https://wa.me/573135252189)
-- Correo: dir.operaciones@cygingenieriaenredes.com
+- Correo: contacto@cygingenieriaenredes.com
 - Ubicación: Barranquilla, Atlántico, Colombia
 
 ## Páginas

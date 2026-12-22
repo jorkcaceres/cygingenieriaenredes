@@ -35,7 +35,7 @@
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li><strong>Correo electrónico:</strong> <a href="mailto:dir.operaciones@cygingenieriaenredes.com">dir.operaciones@cygingenieriaenredes.com</a></li>
+<li><strong>Correo electrónico:</strong> <a href="mailto:contacto@cygingenieriaenredes.com">contacto@cygingenieriaenredes.com</a></li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
@@ -170,7 +170,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>La Dirección de Operaciones de C&amp;G INGENIERÍA EN REDES S.A.S. atiende las peticiones, consultas y reclamos relacionados con datos personales a través del correo <a href="mailto:dir.operaciones@cygingenieriaenredes.com">dir.operaciones@cygingenieriaenredes.com</a> y del teléfono +57 313 525 2189.</p>
+<p>La Dirección de Operaciones de C&amp;G INGENIERÍA EN REDES S.A.S. atiende las peticiones, consultas y reclamos relacionados con datos personales a través del correo <a href="mailto:contacto@cygingenieriaenredes.com">contacto@cygingenieriaenredes.com</a> y del teléfono +57 313 525 2189.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading -->
