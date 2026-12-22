@@ -30,8 +30,23 @@
 			"fontFamilies": [
 				{
 					"slug": "display",
-					"name": "Archivo",
+					"name": "Títulos (Archivo)",
 					"fontFamily": "\"CG Amp\", \"Archivo\", system-ui, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "CG Amp",
+							"fontWeight": "100 900",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"unicodeRange": "U+0026",
+							"src": [ "file:./assets/fonts/amp-montserrat-700.woff2" ]
+						}
+					]
+				},
+				{
+					"slug": "archivo",
+					"name": "Archivo",
+					"fontFamily": "\"Archivo\", system-ui, sans-serif",
 					"fontFace": [
 						{
 							"fontFamily": "Archivo",
@@ -40,14 +55,6 @@
 							"fontStyle": "normal",
 							"fontDisplay": "swap",
 							"src": [ "file:./assets/fonts/archivo-variable.woff2" ]
-						},
-						{
-							"fontFamily": "CG Amp",
-							"fontWeight": "100 900",
-							"fontStyle": "normal",
-							"fontDisplay": "swap",
-							"unicodeRange": "U+0026",
-							"src": [ "file:./assets/fonts/ibm-plex-sans-latin-600-normal.woff2" ]
 						}
 					]
 				},
